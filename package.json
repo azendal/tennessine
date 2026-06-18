@@ -1,0 +1,27 @@
+{
+  "name": "tennessine",
+  "version": "1.0.0",
+  "description": "A light, reactive state synchronizer that bonds state across different browser tabs, iFrames, and workers in real time.",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "state",
+    "sync",
+    "synchronization",
+    "reactive",
+    "broadcastchannel",
+    "multi-tab",
+    "cross-tab",
+    "tabs",
+    "worker",
+    "bond"
+  ],
+  "author": "Fernando Trasviña",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/azendal/tennessine.git"
+  }
+}
